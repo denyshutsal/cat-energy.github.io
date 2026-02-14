@@ -1,0 +1,24 @@
+@import
+  'fonts',
+  'variables',
+  'mixins',
+  'normalize',
+  'base',
+  'grid',
+  'buttons';
+@import
+  'blocks/page-header',
+  'blocks/main-nav',
+  'blocks/site-list',
+  'blocks/user-list',
+  'blocks/banner',
+  'blocks/program',
+  'blocks/about-program',
+  'blocks/case',
+  'blocks/address',
+  'blocks/map',
+  'blocks/page-footer',
+  'blocks/login-modal',
+  'blocks/registration-modal',
+  'blocks/nojs-login',
+  'blocks/nojs-registration';
